@@ -1,7 +1,6 @@
 local capabilities = vim.lsp.protocol.make_client_capabilities()
 
-local cmp_lsp = require('cmp_nvim_lsp')
-capabilities = vim.tbl_deep_extend('force', capabilities, cmp_lsp.default_capabilities())
+capabilities = require('blink.cmp').get_lsp_capabilities()
 
 return {
   cmd = { 'lua-language-server' },
