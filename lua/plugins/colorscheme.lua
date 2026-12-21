@@ -8,8 +8,8 @@ return {
     require('tokyonight').setup({
       transparent = true,
       styles = {
-        sidebars = 'transparent',
-        floats = 'transparent',
+        sidebars = 'normal',
+        floats = 'normal',
         comments = { italic = true },
         keywords = { italic = true }
       }
